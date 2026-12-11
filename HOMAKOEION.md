@@ -1,23 +1,40 @@
 # HOMAKOEION — the course repository system
 
 The general specification of how a course repository is organized and operated.
-It is course-agnostic: the specifics of a course live in its `PROPYLAEA.md`.
-This specification is intended to be extracted into its own repository as the
+It is written for an entire class — instructors and students — and is
+course-agnostic: the specifics of a course live in its `PROPYLAEA.md`. This
+specification is intended to be extracted into its own repository as the
 successor to the Course Repository Specification.
 
-## The two halves
+## The areas
 
-A repository holds two halves side by side, on a single branch:
+A repository holds its areas side by side, on a single branch:
 
 - `canon/` — the authoritative material, in two degrees:
   - `canon/proto/` — the course's own material (the protocanon);
   - `canon/deutero/` — the supplemental material (the deuterocanon).
+- `elenchos/` — the assessment material, in two degrees:
+  - `elenchos/proto/` — the official assessments (exercises, assignments,
+    projects, exams);
+  - `elenchos/deutero/` — supplemental course-level assessments (e.g. on
+    deuterocanon material, or a supplement to an exam).
+- `krisis/` — the examination records: one folder per student, holding that
+  student's performance on the course assessments.
 - `praxis/` — student work, one folder per student, named `<initial>-<surname>`.
+
+## Personal areas
+
+A student may mirror any course-level area inside their own praxis folder as a
+personal one — `praxis/<student>/canon/`, `praxis/<student>/elenchos/`,
+`praxis/<student>/krisis/` — much like a Unix home directory has its own `bin/`
+and `config/`. Personal assessments and their results stay there; the
+course-level records track the course assessments. Raising personal material
+into a course-level area is a separate process, not covered here.
 
 ## Entry documents
 
 - `PROPYLAEA.md` — the course entry point: the course card, how to reach the
-  instructors, the contents of the canon.
+  instructors, and the contents of the course.
 - `AGENTS.md` — the agent entry point; it points to `PROPYLAEA.md` for the
   course specifics and to `HOMAKOEION.md` for the general semantics.
 - `HOMAKOEION.md` — this specification.
@@ -27,13 +44,14 @@ A repository holds two halves side by side, on a single branch:
 
 ## The work system
 
-- Each canon half carries a `PROTHESIS.md` at its root: the work on that half
-  that may be taken by anyone. The file holds only an unordered list; each
-  entry is an imperative verb sentence — "Add X", "Rename X", "Fix Y".
+- Each canon and elenchos half carries a `PROTHESIS.md` at its root: the work
+  on that half that may be taken by anyone. The file holds only an unordered
+  list; each entry is an imperative verb sentence — "Add X", "Rename X",
+  "Fix Y".
 - Each student carries a `ZETEMA.md` in their praxis folder: the work they are
   currently doing and are responsible for. Same format: only an unordered list
   of imperative verb sentences.
-- Work on the canon always starts in the relevant `PROTHESIS.md`. When a
+- Course-level work always starts in the relevant `PROTHESIS.md`. When a
   student takes it on, they remove the entry from the PROTHESIS and add it to
   their ZETEMA.
 - Instructors may also assign work directly to a student by adding the entry to
@@ -45,7 +63,7 @@ A repository holds two halves side by side, on a single branch:
 
 ## Conventions
 
-- One branch; canon and praxis coexist in a single working tree.
+- One branch; the areas coexist in a single working tree.
 - File names: `snake_case`, lowercase; instances two-digit zero-padded
   (`lecture_01.pdf`).
 - Folders: lowercase, singular.

@@ -1,0 +1,16 @@
+- Add Erickson, *Algorithms* (2019) to reading — free (jeffe.cs.illinois.edu/algorithms)
+- Add Dasgupta, Papadimitriou & Vazirani, *Algorithms* (2006) to reading — free draft
+- Add Roughgarden, *Algorithms Illuminated*, Parts 1–4 (2017–2020) to reading
+- Add Mehlhorn & Sanders, *Algorithms and Data Structures: The Basic Toolbox* (2008) to reading — free
+- Add Motwani & Raghavan, *Randomized Algorithms* (1995) to reading — free
+- Add Mitzenmacher & Upfal, *Probability and Computing* (2nd ed., 2017) to reading
+- Add Dubhashi & Panconesi, *Concentration of Measure for the Analysis of Randomized Algorithms* (2009) to reading — free
+- Add Tarjan, *Data Structures and Network Algorithms* (1983) to reading
+- Add Arora & Barak, *Computational Complexity: A Modern Approach* (2009) to reading — free draft
+- Add Garey & Johnson, *Computers and Intractability* (1979) to reading
+- Add Cygan et al., *Parameterized Algorithms* (2015) to reading — free
+- Add Vazirani, *Approximation Algorithms* (2001) to reading
+- Add Williamson & Shmoys, *The Design of Approximation Algorithms* (2011) to reading — free
+- Add Gusfield, *Algorithms on Strings, Trees, and Sequences* (1997) to reading
+- Add Ahuja, Magnanti & Orlin, *Network Flows* (1993) to reading
+- Add Skiena, *The Algorithm Design Manual* (3rd ed., 2020) to reading

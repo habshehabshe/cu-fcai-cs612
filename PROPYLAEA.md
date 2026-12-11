@@ -24,7 +24,7 @@ The general semantics of the structure live in [`HOMAKOEION.md`](HOMAKOEION.md).
 - `board/` — lecture board photos (divide and conquer, karatsuba, selection)
 - `code/` — the C++ benchmarks from the slides
 - `reading/` — CLRS 4e, Kleinberg–Tardos, and Dr. Allam's Master Theorem and Disjoint Sets handouts
-- `recording/` — recordings (untracked)
+- `recording/` — recordings
 
 `canon/deutero/` — the supplemental shelf; the books to add are listed in its [`PROTHESIS.md`](canon/deutero/PROTHESIS.md).
 

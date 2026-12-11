@@ -49,6 +49,11 @@ The general semantics of the structure live in [`HOMAKOEION.md`](HOMAKOEION.md).
 with personal areas — `canon/`, `elenchos/`, `krisis/` — mirroring the
 course-level ones.
 
+## The calendar
+
+- [`PARAPEGMA.md`](PARAPEGMA.md) — the long-term calendar of the course.
+- [`SEMEION.md`](SEMEION.md) — the short-term schedule of the course.
+
 ## The system
 
 Course-level work is offered in a `PROTHESIS.md` and claimed into a student's

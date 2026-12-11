@@ -7,7 +7,8 @@ This repository follows the course-repository system. Read both before acting:
 - [`PROPYLAEA.md`](PROPYLAEA.md) — the specifics of this course: the card, the
   instructors, the contents of the canon.
 - [`HOMAKOEION.md`](HOMAKOEION.md) — the general semantics of the structure:
-  the canon and praxis halves, the PROTHESIS/ZETEMA work system, the conventions.
+  the canon, elenchos, krisis and praxis areas, the PROTHESIS/ZETEMA work
+  system, the conventions.
 
 ## Agent rules
 

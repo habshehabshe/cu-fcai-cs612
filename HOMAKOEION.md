@@ -31,6 +31,19 @@ and `config/`. Personal assessments and their results stay there; the
 course-level records track the course assessments. Raising personal material
 into a course-level area is a separate process, not covered here.
 
+Students are recommended to mirror the course's patterns in their personal
+praxis — the same areas and the course documents (e.g. the calendar,
+`PARAPEGMA` and `SEMEION`), with extensions of their choosing. A student may
+keep their own `.gitignore` in their praxis folder for private material, such
+as their schedules.
+
+## The course calendar
+
+- `PARAPEGMA.md` — the long-term calendar of the course: the milestones and
+  phases across the whole term.
+- `SEMEION.md` — the short-term schedule of the course: what is happening now
+  and what comes next.
+
 ## Entry documents
 
 - `PROPYLAEA.md` — the course entry point: the course card, how to reach the
@@ -69,7 +82,7 @@ into a course-level area is a separate process, not covered here.
 - Folders: lowercase, singular.
 - Do not repeat the folder name in the file name.
 - System documents use ALL-CAPS names: `PROPYLAEA.md`, `PROTHESIS.md`,
-  `ZETEMA.md`, `HOMAKOEION.md`, `AGENTS.md`.
+  `ZETEMA.md`, `HOMAKOEION.md`, `AGENTS.md`, `PARAPEGMA.md`, `SEMEION.md`.
 - Reading shelves use `Capitalized_Snake_Case`: author last names, then the
   full title, then the edition
   (`Cormen_Leiserson_Rivest_Stein_Introduction_to_Algorithms_4th_Edition.pdf`).
